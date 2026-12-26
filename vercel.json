@@ -1,0 +1,11 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    { "source": "/product/deeper-roots", "destination": "/portfolio/deeper-roots/", "permanent": true },
+    { "source": "/product/:path*", "destination": "/portfolio/", "permanent": true },
+    { "source": "/shop/:path*", "destination": "/portfolio/", "permanent": true },
+    { "source": "/my-account/:path*", "destination": "/author-login/", "permanent": false },
+    { "source": "/vendor-dashboard/:path*", "destination": "/author-login/", "permanent": false },
+    { "source": "/dashboard/:path*", "destination": "/author-login/", "permanent": false }
+  ]
+}

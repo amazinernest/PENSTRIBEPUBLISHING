@@ -1,0 +1,30 @@
+# For Apache hosting such as cPanel. Upload the contents of /out to public_html.
+ErrorDocument 404 /404.html
+Options -Indexes
+RewriteEngine On
+RewriteCond %{HTTPS} off
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# Old bookshop addresses
+RewriteRule ^product/deeper-roots/?$ /portfolio/deeper-roots/ [L,R=301]
+RewriteRule ^product/kanakana.*$ /portfolio/kannakanna/ [L,R=301]
+RewriteRule ^product/interceding-with-love.*$ /portfolio/interceding-with-love/ [L,R=301]
+RewriteRule ^product/the-complete-woman.*$ /portfolio/the-complete-woman/ [L,R=301]
+RewriteRule ^product/unbound.*$ /portfolio/unbound/ [L,R=301]
+RewriteRule ^product/time-to-rise.*$ /portfolio/time-to-rise/ [L,R=301]
+RewriteRule ^product/my-improov-experience/?$ /portfolio/my-improov-experience/ [L,R=301]
+RewriteRule ^(product|shop|product-category)(/.*)?$ /portfolio/ [L,R=301]
+RewriteRule ^(my-account|dashboard|vendor-dashboard|my-orders|author-registration)(/.*)?$ /author-login/ [L,R=302]
+# Casino and pharmacy pages injected into the old site: tell search engines they are gone for good
+RewriteRule (casino|viagra|cialis|levitra|vardenafil|sildenafil|tadalafil|-price|-usa|pharmacy|prescription|^buy-|^order-|^purchase-|^cheap-|^generic-) - [G,NC,L]
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 30 days"
+ExpiresByType text/html "access plus 0 seconds"
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css|woff2)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+Header set X-Content-Type-Options nosniff
+Header set Referrer-Policy strict-origin-when-cross-origin
+</IfModule>
