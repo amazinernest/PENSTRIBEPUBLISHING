@@ -3,9 +3,9 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
-import { loginHref, nav, site, startHref } from "@/lib/site";
+import { nav, startHref } from "@/lib/site";
 import { services } from "@/data/services";
-import { A, Button } from "./ui";
+import { Button } from "./ui";
 
 export default function Nav() {
   const path = usePathname();
@@ -35,10 +35,6 @@ export default function Nav() {
       <header className={`nav ${solid ? "solid" : ""}`}>
         <div className="nav-in">
           <Link href="/" className="logo" aria-label="Penstribe Publishing, home">{logo}</Link>
-          <div className="switch" role="group" aria-label="Penstribe or Bookivo">
-            <span aria-current="true">Penstribe</span>
-            <a href={site.bookivo.url} target="_blank" rel="noopener" aria-label="Go to Bookivo, opens in a new tab"><i aria-hidden="true" /><span>Bookivo</span></a>
-          </div>
           <nav className="nav-links" aria-label="Main">
             {nav.map((n) => n.label === "Services" ? (
               <div key={n.href} className="has-drop" onMouseEnter={() => setDrop(true)} onMouseLeave={() => setDrop(false)} onBlur={(e) => { if (!e.currentTarget.contains(e.relatedTarget as Node)) setDrop(false); }} onKeyDown={(e) => { if (e.key === "Escape") setDrop(false); }}>
@@ -49,7 +45,6 @@ export default function Nav() {
             ) : <Link key={n.href} href={n.href} className={active(n.href) ? "on" : ""} aria-current={active(n.href) ? "page" : undefined}>{n.label}</Link>)}
           </nav>
           <div className="nav-end">
-            <A href={loginHref} className="login">Login</A>
             <Button href={startHref} tone="white" small className="nav-cta">Start Your Project</Button>
             <button ref={burger} className="burger" aria-label="Open menu" aria-expanded={open} aria-controls="mobile-menu" onClick={() => setOpen(true)}><Menu size={24} /></button>
           </div>
@@ -58,7 +53,7 @@ export default function Nav() {
       <div id="mobile-menu" ref={menu} className={`mm ${open ? "show" : ""}`} role="dialog" aria-modal="true" aria-label="Menu" inert={!open}>
         <div className="mm-top"><Link href="/" className="logo" onClick={() => setOpen(false)}>{logo}</Link><button className="burger" aria-label="Close menu" onClick={() => { setOpen(false); burger.current?.focus(); }}><X size={24} /></button></div>
         <nav aria-label="Mobile">{nav.map((n, i) => <Link key={n.href} href={n.href} style={{ transitionDelay: `${60 + i * 35}ms` }} onClick={() => setOpen(false)} className={active(n.href) ? "on" : ""}>{n.label}<ArrowUpRight size={20} /></Link>)}</nav>
-        <div className="mm-end"><Button href={startHref} tone="gold">Start Your Project</Button><Button href={loginHref} tone="line" arrow={false}>Login</Button><a href={site.bookivo.url} target="_blank" rel="noopener">Visit Bookivo</a></div>
+        <div className="mm-end"><Button href={startHref} tone="gold">Start Your Project</Button></div>
       </div>
     </>
   );

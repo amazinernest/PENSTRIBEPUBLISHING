@@ -17,12 +17,10 @@ export const site = {
   phoneHref: "tel:+2349111687995",
   whatsapp: "https://wa.me/2349111687995",
   automate: { url: "https://penstribeautomate.com/", live: false },
-  bookivo: { url: "https://www.bookivoapp.com/", signup: "https://www.bookivoapp.com/signup", login: "https://www.bookivoapp.com/signin" },
   /** Add profile URLs here and the icons appear in the footer. The old site showed icons with no links behind them. */
   social: { facebook: "", x: "", instagram: "" },
 };
 export const startHref = site.automate.live ? site.automate.url : "/start/";
-export const loginHref = site.automate.live ? site.automate.url : "/author-login/";
 export const wa = (text: string) => `${site.whatsapp}?text=${encodeURIComponent(text)}`;
 export const nav = [
   { label: "Home", href: "/" },

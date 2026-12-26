@@ -29,7 +29,7 @@ Next.js 16, React 19 and TypeScript, exported as plain static files. It runs on 
 
 ## Penstribe Automate switch
 
-`penstribeautomate.com` could not be reached when this site was built on 26 December 2026. Until it returns, Start Your Project opens the form at `/start/`, which hands the author's brief to WhatsApp or email. When the domain works, set `automate.live` to `true` in `lib/site.ts` and build again. Every start, login and pricing button then goes to Automate.
+`penstribeautomate.com` could not be reached when this site was built on 26 December 2026. Until it returns, Start Your Project opens the form at `/start/`, which hands the author's brief to WhatsApp or email. When the domain works, set `automate.live` to `true` in `lib/site.ts` and build again. Every start and pricing button then goes to Automate.
 
 ## Social links
 

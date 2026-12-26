@@ -1,10 +1,9 @@
-import { Plus, CalendarClock, MessagesSquare, Mic, Users } from "lucide-react";
+import { Plus } from "lucide-react";
 import { book } from "@/lib/books";
 import { faqs } from "@/data/faqs";
-import { site, startHref, wa } from "@/lib/site";
+import { startHref, wa } from "@/lib/site";
 import { Book, Button, Label, SectionHeading } from "../ui";
 import Calculator from "./Calculator";
-import Marquee from "./Marquee";
 
 export function Pricing() {
   return <section className="sec dots" id="pricing"><div className="wrap"><SectionHeading label="Pricing" title="Know what your book will cost before you begin.">Choose the services your manuscript requires, then receive a clear price for exactly that selection in Nigerian naira.</SectionHeading><Calculator /></div></section>;
@@ -20,15 +19,6 @@ export function Testimonials() {
         <figure><blockquote>“The professionalism and attention to detail were outstanding. From editing to final formatting, every step was handled with care. I highly recommend Penstribe for any author serious about quality.”</blockquote><figcaption><b>Published author</b><span>Abuja, Nigeria</span></figcaption></figure>
       </div>
     </div></section>
-  );
-}
-export function Bookivo() {
-  const cards = ([["hero/hero-author-mobile", Mic, "Voice posts", "Share the journey between books"], ["services/writer-at-desk", CalendarClock, "Pre-orders", "Open orders before release day"], ["services/consultation", MessagesSquare, "Reading Rooms", "Discuss a book chapter by chapter"], ["backgrounds/closing-author-mobile", Users, "Subscriptions", "Readers follow and support you"]] as const).map(([src, I, t, d]) => <div className="bk" key={t}><img src={`/images/${src}.webp`} alt="" loading="lazy" width={600} height={720} /><p className="glass"><I size={22} strokeWidth={1.5} aria-hidden="true" /><span><b>{t}</b>{d}</span></p></div>);
-  return (
-    <section className="bookivo" id="bookivo">
-      <div className="bk-l"><div data-reveal><Label>Bookivo</Label><h2 className="h-sub">Give your published book a home on Bookivo.</h2><p>Penstribe prepares your book. Bookivo, our sister platform, is where you publish it, meet your readers and earn from your work. Authors sell eBooks, paperbacks and hardcovers, and keep their rights.</p><Button href={site.bookivo.url} tone="navy">Explore Bookivo</Button></div></div>
-      <div className="bk-r"><Marquee a={cards} /></div>
-    </section>
   );
 }
 export function FaqList({ open = 0 }: { open?: number }) {

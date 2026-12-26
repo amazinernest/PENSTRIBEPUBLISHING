@@ -8,6 +8,5 @@ export const faqs = [
   { q: "How do I track my publishing project?", a: "Projects are managed through Penstribe Automate, where you can follow each milestone, talk to the team working on your book and review what has been completed." },
   { q: "Can I request revisions?", a: "Yes. Every service you choose includes two revisions. Further revisions are possible at an additional charge." },
   { q: "Do you provide book marketing services?", a: "Yes. We help with launch strategy, social media marketing, book trailers, flyers, promotional graphics and author websites." },
-  { q: "What happens after my book is published?", a: "Once your fees are paid in full, the finished files are yours, and any ISBN bought through us is registered in your name. You can publish on Bookivo or use your files wherever you like." },
-  { q: "How does Bookivo work?", a: "Bookivo is a social publishing platform for African authors and readers. You create a free account, publish eBooks, paperbacks or hardcovers, post updates for your readers and earn from sales and subscriptions. Bookivo states that authors keep 85 to 90 per cent of earnings." },
+  { q: "What happens after my book is published?", a: "Once your fees are paid in full, the finished files are yours, and any ISBN bought through us is registered in your name. You can sell and share your book wherever you like." },
 ];

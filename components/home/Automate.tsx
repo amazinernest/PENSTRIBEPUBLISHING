@@ -1,6 +1,6 @@
 import { Bell, Check, CreditCard, FileCheck2, FolderOpen, LayoutGrid, ListChecks, MessageSquareText, Receipt, UploadCloud, Milestone } from "lucide-react";
 import { book } from "@/lib/books";
-import { loginHref, startHref } from "@/lib/site";
+import { startHref } from "@/lib/site";
 import { Button, Label } from "../ui";
 const f = [[UploadCloud, "Project submission", "Send your manuscript, goals and timeline in one place."], [Receipt, "Instant pricing", "See what each service costs before you commit."], [ListChecks, "Service selection", "Choose only what your book needs."], [Milestone, "Project tracking", "Follow every milestone as it is completed."], [MessageSquareText, "Editorial communication", "Talk directly with the people working on your book."], [FileCheck2, "Review and approval", "Approve finished work or ask for changes."], [CreditCard, "Payment management", "Pay in full, or start with 60 per cent."], [FolderOpen, "Completed deliverables", "Collect your finished files when the work is done."]] as const;
 export default function Automate() {
@@ -9,7 +9,7 @@ export default function Automate() {
     <section className="auto" id="automate">
       <div className="auto-sky"><img src="/images/backgrounds/pages-sky.webp" alt="" width={1920} height={1088} loading="lazy" /></div>
       <div className="wrap auto-in">
-        <header className="sh sh-center" data-reveal><Label>Penstribe Automate</Label><h2 className="h-section">Manage your entire publishing project in one place.</h2><p className="lead">Submit your manuscript, select your services, review your costs and monitor your publishing progress through one convenient platform.</p><div className="btns"><Button href={startHref} tone="gold">Start a Project</Button><Button href={loginHref} tone="glass" arrow={false}>Log In to Your Dashboard</Button></div></header>
+        <header className="sh sh-center" data-reveal><Label>Penstribe Automate</Label><h2 className="h-section">Manage your entire publishing project in one place.</h2><p className="lead">Submit your manuscript, select your services, review your costs and monitor your publishing progress through one convenient platform.</p><div className="btns"><Button href={startHref} tone="gold">Start a Project</Button></div></header>
         <div className="dash-w" data-reveal>
           <div className="dash" role="img" aria-label="Illustration of a publishing project dashboard with sample data" data-inview><div aria-hidden="true">
             <aside><img src="/images/brand/penstribe-logo.webp" alt="" loading="lazy" width={720} height={360} />{[[LayoutGrid, "Overview"], [Milestone, "Milestones"], [MessageSquareText, "Messages"], [FolderOpen, "Files"], [CreditCard, "Payments"]].map(([I, t], i) => { const Ic = I as typeof LayoutGrid; return <span key={t as string} className={i === 0 ? "on" : ""}><Ic size={16} />{t as string}</span>; })}</aside>

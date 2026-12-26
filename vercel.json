@@ -53,27 +53,27 @@
     },
     {
       "source": "/my-account(/.*)?",
-      "destination": "/author-login/",
+      "destination": "/contact/",
       "permanent": false
     },
     {
       "source": "/dashboard(/.*)?",
-      "destination": "/author-login/",
+      "destination": "/contact/",
       "permanent": false
     },
     {
       "source": "/vendor-dashboard(/.*)?",
-      "destination": "/author-login/",
+      "destination": "/contact/",
       "permanent": false
     },
     {
       "source": "/my-orders(/.*)?",
-      "destination": "/author-login/",
+      "destination": "/contact/",
       "permanent": false
     },
     {
       "source": "/author-registration(/.*)?",
-      "destination": "/author-login/",
+      "destination": "/contact/",
       "permanent": false
     }
   ]

@@ -26,7 +26,7 @@ async def main():
         b=await p.chromium.launch();c=await b.new_context(viewport={'width':1440,'height':900},reduced_motion='reduce');g=await c.new_page()
         for w in(1440,390):
             await g.set_viewport_size({'width':w,'height':900})
-            for u in('/','/services/','/services/marketing/','/portfolio/','/portfolio/unbound/','/pricing/','/start/','/contact/','/faqs/','/author-login/','/terms-and-conditions/'):
+            for u in('/','/services/','/services/marketing/','/portfolio/','/portfolio/unbound/','/pricing/','/start/','/contact/','/faqs/','/terms-and-conditions/'):
                 await g.goto(B+u);await g.wait_for_timeout(200);await g.evaluate(axe)
                 v=await g.evaluate("axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa','wcag22aa']}).then(r=>r.violations.map(v=>v.id+' x'+v.nodes.length+' '+v.nodes.slice(0,3).map(n=>n.target+' '+(n.any[0]?.message||'').slice(0,110)).join(' || ')))")
                 if v: print(w,u,*v,sep='\n   ')

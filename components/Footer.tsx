@@ -1,9 +1,9 @@
-import { loginHref, site, startHref } from "@/lib/site";
+import { site, startHref } from "@/lib/site";
 import { A } from "./ui";
 const cols = [
   { t: "Company", l: [["About Us", "/about/"], ["Our Process", "/process/"], ["Portfolio", "/portfolio/"], ["Pricing", "/pricing/"], ["Contact", "/contact/"]] },
   { t: "Services", l: [["Editorial Services", "/services/editorial/"], ["Book Design", "/services/design-and-production/"], ["Book Printing", "/services/design-and-production/#book-printing"], ["Marketing and Promotion", "/services/marketing/"], ["Publishing Consultation", "/services/consultation/"]] },
-  { t: "Author Resources", l: [["Penstribe Automate", "/#automate"], ["Author Login", loginHref], ["Start a Project", startHref], ["Bookivo", site.bookivo.url], ["Frequently Asked Questions", "/faqs/"], ["Royalty Policy", "/royalty-payment/"]] },
+  { t: "Author Resources", l: [["Start a Project", startHref], ["Frequently Asked Questions", "/faqs/"], ["Royalty Policy", "/royalty-payment/"]] },
 ];
 export default function Footer() {
   const social = Object.entries(site.social).filter(([, u]) => u);
