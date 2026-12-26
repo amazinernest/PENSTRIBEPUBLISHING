@@ -1,11 +1,80 @@
 {
   "trailingSlash": true,
   "redirects": [
-    { "source": "/product/deeper-roots", "destination": "/portfolio/deeper-roots/", "permanent": true },
-    { "source": "/product/:path*", "destination": "/portfolio/", "permanent": true },
-    { "source": "/shop/:path*", "destination": "/portfolio/", "permanent": true },
-    { "source": "/my-account/:path*", "destination": "/author-login/", "permanent": false },
-    { "source": "/vendor-dashboard/:path*", "destination": "/author-login/", "permanent": false },
-    { "source": "/dashboard/:path*", "destination": "/author-login/", "permanent": false }
+    {
+      "source": "/product/deeper-roots(/?)",
+      "destination": "/portfolio/deeper-roots/",
+      "permanent": true
+    },
+    {
+      "source": "/product/kanakana(.*)",
+      "destination": "/portfolio/kannakanna/",
+      "permanent": true
+    },
+    {
+      "source": "/product/interceding-with-love(.*)",
+      "destination": "/portfolio/interceding-with-love/",
+      "permanent": true
+    },
+    {
+      "source": "/product/the-complete-woman(.*)",
+      "destination": "/portfolio/the-complete-woman/",
+      "permanent": true
+    },
+    {
+      "source": "/product/unbound(.*)",
+      "destination": "/portfolio/unbound/",
+      "permanent": true
+    },
+    {
+      "source": "/product/time-to-rise(.*)",
+      "destination": "/portfolio/time-to-rise/",
+      "permanent": true
+    },
+    {
+      "source": "/product/my-improov-experience(.*)",
+      "destination": "/portfolio/my-improov-experience/",
+      "permanent": true
+    },
+    {
+      "source": "/product(/.*)?",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/product-category(/.*)?",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/shop(/.*)?",
+      "destination": "/portfolio/",
+      "permanent": true
+    },
+    {
+      "source": "/my-account(/.*)?",
+      "destination": "/author-login/",
+      "permanent": false
+    },
+    {
+      "source": "/dashboard(/.*)?",
+      "destination": "/author-login/",
+      "permanent": false
+    },
+    {
+      "source": "/vendor-dashboard(/.*)?",
+      "destination": "/author-login/",
+      "permanent": false
+    },
+    {
+      "source": "/my-orders(/.*)?",
+      "destination": "/author-login/",
+      "permanent": false
+    },
+    {
+      "source": "/author-registration(/.*)?",
+      "destination": "/author-login/",
+      "permanent": false
+    }
   ]
 }
