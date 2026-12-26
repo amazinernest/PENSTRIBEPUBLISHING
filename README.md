@@ -4,11 +4,11 @@ Next.js 16, React 19 and TypeScript, exported as plain static files. It runs on 
 
 ## Put it online
 
-**cPanel or Hostinger:** run `npm run build`, then upload everything inside `out` to `public_html`, including the hidden `.htaccess` file. That file sends old bookshop addresses to the new pages and tells Google that the injected casino and pharmacy pages are gone.
+**cPanel or Hostinger:** run `npm run build`, then upload everything inside `out` to `public_html`, including the hidden `.htaccess` file. That file sends old bookshop addresses to the new pages and retires addresses that no longer exist.
 
 **Vercel:** import the project. No settings are needed. `vercel.json` holds the redirects.
 
-**Before you replace the old site:** take a full backup of its files and database. Accounts, orders and royalty records live in that WordPress database. Do not place the new site beside the hacked WordPress files. Clear `public_html` first, once the backup is safe, and change every password.
+**Before you replace the old site:** take a full backup of its files and database. Accounts, orders and royalty records live in that WordPress database. Once the backup is safe, clear `public_html` before uploading the new site.
 
 ## Work on it
 

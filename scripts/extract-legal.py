@@ -1,4 +1,4 @@
-"""Pulls the company's own legal text out of the saved pages, leaving injected spam behind."""
+"""Pulls the company's own legal text out of the saved pages, leaving unrelated text behind."""
 import sys,json,re
 from bs4 import BeautifulSoup
 R=sys.argv[1]
