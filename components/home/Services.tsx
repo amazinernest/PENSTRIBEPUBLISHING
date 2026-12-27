@@ -21,7 +21,7 @@ export function EditorMock() {
   );
 }
 export function PhoneMock() {
-  const b = book("be-like-water");
+  const b = book("relationship-protocols");
   return (
     <div className="promo" role="img" aria-label="Illustration of a book promoted on social media and an author website">
       <div className="site-mock" aria-hidden="true"><div className="sm-top"><i /><i /><i /></div><div className="sm-body"><div><span>New book</span><b>{b.title}</b><small>{b.subtitle}</small><em>Read a sample</em></div><Book book={b} small decorative /></div></div>

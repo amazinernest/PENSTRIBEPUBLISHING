@@ -15,6 +15,10 @@ RewriteRule ^product/time-to-rise.*$ /portfolio/time-to-rise/ [L,R=301]
 RewriteRule ^product/my-improov-experience/?$ /portfolio/my-improov-experience/ [L,R=301]
 RewriteRule ^(product|shop|product-category)(/.*)?$ /portfolio/ [L,R=301]
 RewriteRule ^(my-account|dashboard|vendor-dashboard|my-orders|author-registration)(/.*)?$ /contact/ [L,R=302]
+# Books no longer listed
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^portfolio/[^/]+/?$ /portfolio/ [L,R=302]
 # Retired addresses: tell search engines they are gone for good
 RewriteRule (casino|viagra|cialis|levitra|vardenafil|sildenafil|tadalafil|-price|-usa|pharmacy|prescription|^buy-|^order-|^purchase-|^cheap-|^generic-) - [G,NC,L]
 <IfModule mod_expires.c>

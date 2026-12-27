@@ -1,10 +1,10 @@
 /**
  * One place for every business detail and outside destination.
  *
- * automate.live: penstribeautomate.com did not resolve when this site was built
- * (26 December 2026). While it is false, every "Start Your Project" button opens
- * the on-site project form, which sends the brief to Penstribe by WhatsApp or email.
- * Set it to true once the domain is back and every button switches to it.
+ * automate: projects start on Penstribe Automate. Because the address did not answer on
+ * 27 December 2026, visitors' browsers check it (see components/Motion.tsx). When it answers over
+ * HTTPS, every "Start Your Project" and pricing button opens it. When it does not, the buttons
+ * use the on-site form at /start/. Set `live` to true to skip the check and always link to it.
  */
 export const site = {
   name: "Penstribe Publishing",
@@ -16,7 +16,7 @@ export const site = {
   phoneDisplay: "+234 911 168 7995",
   phoneHref: "tel:+2349111687995",
   whatsapp: "https://wa.me/2349111687995",
-  automate: { url: "https://penstribeautomate.com/", live: false },
+  automate: { url: "https://penstribeautomate.tech/", live: false },
   /** Add profile URLs here and the icons appear in the footer. The old site showed icons with no links behind them. */
   social: { facebook: "", x: "", instagram: "" },
 };

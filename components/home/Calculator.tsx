@@ -30,7 +30,7 @@ export default function Calculator() {
         <dl><div><dt>Estimated length in print</dt><dd>about {pages} pages</dd></div><div><dt>Currency</dt><dd>Naira (₦)</dd></div><div><dt>To begin</dt><dd>60% minimum</dd></div></dl>
         {site.automate.live
           ? <a className="btn btn-gold" href={site.automate.url} target="_blank" rel="noopener"><span>Calculate My Publishing Cost</span><ArrowUpRight size={18} /></a>
-          : <a className="btn btn-gold" href={wa(msg)} target="_blank" rel="noopener"><span>Get My Publishing Cost</span><ArrowUpRight size={18} /></a>}
+          : <a className="btn btn-gold" data-automate="" href={wa(msg)} target="_blank" rel="noopener"><span>Get My Publishing Cost</span><ArrowUpRight size={18} /></a>}
         <a className="calc-alt" href={site.automate.live ? site.automate.url : `/start/?${q}`}>Or start your project with this selection</a>
       </aside>
     </div>

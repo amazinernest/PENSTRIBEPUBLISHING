@@ -43,7 +43,7 @@ async def main():
         await g.click('text=Send on WhatsApp');print('validation',await g.locator('.fe').all_inner_texts())
         await g.fill('#name','Test Author');await g.fill('#email','test@example.com')
         await g.evaluate("window.open=(u)=>{window.__u=u}");await g.click('text=Send on WhatsApp');print('whatsapp',unquote(await g.evaluate('window.__u')))
-        await g.goto(B+'/portfolio/');await g.fill('[type=search]','kannak');print('search',await g.locator('.cat li').count());await g.fill('[type=search]','');await g.click('text=Young adult');print('filter',await g.locator('.cat li').count())
+        await g.goto(B+'/portfolio/');await g.fill('[type=search]','kannak');print('search',await g.locator('.cat li').count());await g.fill('[type=search]','');await g.click('text=Self help');print('filter',await g.locator('.cat li').count())
         nc=await b.new_context(java_script_enabled=False,viewport={'width':1440,'height':900});q=await nc.new_page();await q.goto(B+'/');print('no JS: h1 visible',await q.is_visible('h1'),'hidden reveals',await q.evaluate('1') if False else await q.locator('.stage-t h3').is_visible())
         await b.close()
 asyncio.run(main())

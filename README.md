@@ -27,9 +27,9 @@ Next.js 16, React 19 and TypeScript, exported as plain static files. It runs on 
 | Colours, type, spacing | top of `app/globals.css` |
 | Terms and royalty policy | `data/terms.json`, `data/royalty.json` |
 
-## Penstribe Automate switch
+## Penstribe Automate
 
-`penstribeautomate.com` could not be reached when this site was built on 26 December 2026. Until it returns, Start Your Project opens the form at `/start/`, which hands the author's brief to WhatsApp or email. When the domain works, set `automate.live` to `true` in `lib/site.ts` and build again. Every start and pricing button then goes to Automate.
+Project and pricing buttons open `https://penstribeautomate.tech` whenever it answers, and the form at `/start/` when it does not. The check runs in the visitor's browser. To link to Automate always, set `automate.live` to `true` in `lib/site.ts` and build again.
 
 ## Social links
 

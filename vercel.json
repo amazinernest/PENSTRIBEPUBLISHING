@@ -75,6 +75,166 @@
       "source": "/author-registration(/.*)?",
       "destination": "/contact/",
       "permanent": false
+    },
+    {
+      "source": "/portfolio/be-like-water(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/still-i-rise(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/thin-line(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-foolishness-of-the-black-man(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/ashes-of-control(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-quiet-truth(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/beyond-balance(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/when-men-speak(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/laughing-at-the-enemy(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/whispers-in-shadows(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-solace-of-the-heart(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/light-in-the-dark(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/dear-best-eens(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/destiny-malpractice(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/but-no-one-understands(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/you-worth-more(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/gratitude-stretch(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/from-ordinary-to-extraordinary(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/finding-god-early(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/911-no-let-emotions-run-you-street(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-visibility-guide(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/identifying-the-real-you(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/girlmatics(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/beyond-the-surface(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/who-do-men-say-i-am(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-unveiling(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/secrets-to-discovering-your-place-in-life(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-way-to-the-north(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/before-you-give(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/do-it-afraid-how(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/family-issues(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
+    },
+    {
+      "source": "/portfolio/the-holy-spirit-in-you(/?)",
+      "destination": "/portfolio/",
+      "permanent": false
     }
   ]
 }
