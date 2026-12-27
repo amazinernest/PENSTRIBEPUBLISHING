@@ -25,7 +25,7 @@ Next.js 16, React 19 and TypeScript, exported as plain static files. It runs on 
 | Questions and answers | `data/faqs.ts` |
 | Books | `data/books.json` and `public/images/books` |
 | Colours, type, spacing | top of `app/globals.css` |
-| Terms and royalty policy | `data/terms.json`, `data/royalty.json` |
+| Terms and conditions | `data/terms.json` |
 
 ## Penstribe Automate
 

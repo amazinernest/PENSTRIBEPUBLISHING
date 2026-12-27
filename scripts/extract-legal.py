@@ -2,7 +2,7 @@
 import sys,json,re
 from bs4 import BeautifulSoup
 R=sys.argv[1]
-for f,o in(('terms-and-conditions','terms'),('royalty-payment','royalty')):
+for f,o in(('terms-and-conditions','terms'),):
     s=BeautifulSoup(open(f'{R}/{f}.html',errors='ignore').read(),'html.parser')
     out=[];seen=set()
     for w in s.select('.elementor-widget-text-editor,.elementor-widget-heading'):

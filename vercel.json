@@ -235,6 +235,11 @@
       "source": "/portfolio/the-holy-spirit-in-you(/?)",
       "destination": "/portfolio/",
       "permanent": false
+    },
+    {
+      "source": "/royalty-payment(/?)",
+      "destination": "/contact/",
+      "permanent": false
     }
   ]
 }
