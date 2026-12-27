@@ -10,7 +10,6 @@ export const site = {
   rc: "RC 7928557",
   url: "https://penstribepublishing.com",
   email: "hello@penstribepublishing.com",
-  royaltiesEmail: "royalties@penstribepublishing.com",
   phoneDisplay: "+234 911 168 7995",
   phoneHref: "tel:+2349111687995",
   whatsapp: "https://wa.me/2349111687995",
