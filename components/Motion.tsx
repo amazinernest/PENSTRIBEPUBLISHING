@@ -1,7 +1,6 @@
 "use client";
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
-import { site } from "@/lib/site";
 /** One observer for the whole site: reveals, counters and in-view flags. Content is fully visible without it. */
 export default function Motion() {
   const path = usePathname();
@@ -22,23 +21,5 @@ export default function Motion() {
     document.querySelectorAll<HTMLElement>("[data-reveal],[data-count],[data-inview]").forEach((el) => io.observe(el));
     return () => io.disconnect();
   }, [path]);
-  useEffect(() => {
-    if (site.automate.live) return;
-    let up = false, asked = false;
-    // Asked just after the page settles, or on the first sign of a visitor if sooner.
-    const ask = () => { if (asked) return; asked = true; fetch(site.automate.url, { mode: "no-cors", cache: "no-store", credentials: "omit" }).then(() => { up = true; }, () => {}); };
-    const go = (e: MouseEvent) => {
-      if (!up || e.defaultPrevented || e.button !== 0) return;
-      const a = (e.target as Element).closest?.('a[href^="/start/"],a[data-automate]');
-      if (!a) return;
-      e.preventDefault(); e.stopPropagation();
-      window.open(site.automate.url, "_blank", "noopener");
-    };
-    const signs = ["pointermove", "pointerdown", "scroll", "keydown", "touchstart"];
-    signs.forEach((s) => addEventListener(s, ask, { once: true, passive: true }));
-    const soon = setTimeout(ask, 300);
-    document.addEventListener("click", go, true);
-    return () => { clearTimeout(soon); signs.forEach((s) => removeEventListener(s, ask)); document.removeEventListener("click", go, true); };
-  }, []);
   return null;
 }

@@ -29,7 +29,7 @@ Next.js 16, React 19 and TypeScript, exported as plain static files. It runs on 
 
 ## Penstribe Automate
 
-Project and pricing buttons open `https://penstribeautomate.tech` whenever it answers, and the form at `/start/` when it does not. The check runs in the visitor's browser. To link to Automate always, set `automate.live` to `true` in `lib/site.ts` and build again.
+Project and pricing buttons open `https://penstribeautomates.tech`. If it is ever down for long, set `automate.live` to `false` in `lib/site.ts` and build again: the buttons then use the form at `/start/`.
 
 ## Social links
 
