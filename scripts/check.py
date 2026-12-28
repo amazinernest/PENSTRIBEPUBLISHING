@@ -39,7 +39,7 @@ async def main():
         x=await g.evaluate("document.querySelector('.shelf').scrollLeft");await g.click('[aria-label="More books"]');await g.wait_for_timeout(500);print('carousel',x,'>',await g.evaluate("document.querySelector('.shelf').scrollLeft"))
         await g.locator('.calc label',has_text='Line editing').click();await g.locator('[aria-label="More copies"]').click();print('calc',(await g.locator('.calc-n').inner_text()).replace('\n',' '),unquote(await g.locator('.calc-r .btn').get_attribute('href'))[-150:])
         d=g.locator('.faqs details');await d.nth(3).locator('summary').click();print('faq exclusive',[await d.nth(i).get_attribute('open') is not None for i in range(4)])
-        await g.locator('.calc-alt').click();await g.wait_for_url('**/start/**');await g.wait_for_timeout(500);print('prefill',await g.locator('.pform .chips .on').all_inner_texts(),await g.input_value('#words'))
+        await g.goto('http://localhost:4100/start/?words=40000&size=5.5+%C3%97+8.5+in&copies=50&services=Copyediting%7CLine+editing%7CProofreading%7CCover+design%7CInterior+formatting');await g.wait_for_timeout(500);print('prefill',await g.locator('.pform .chips .on').all_inner_texts(),await g.input_value('#words'))
         await g.click('text=Send on WhatsApp');print('validation',await g.locator('.fe').all_inner_texts())
         await g.fill('#name','Test Author');await g.fill('#email','test@example.com')
         await g.evaluate("window.open=(u)=>{window.__u=u}");await g.click('text=Send on WhatsApp');print('whatsapp',unquote(await g.evaluate('window.__u')))

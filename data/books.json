@@ -1,5 +1,44 @@
 [
  {
+  "slug": "christ-the-god-man",
+  "title": "Christ: The God Man",
+  "subtitle": "The unshakable truth of the Triune mystery",
+  "author": "Reverend Korede Ipindumi-Adams",
+  "genre": "Religion",
+  "description": "",
+  "kind": "flat",
+  "w": 760,
+  "h": 1080,
+  "spine": "#0e0a05",
+  "featured": true
+ },
+ {
+  "slug": "johns-gospel-revelation-volume-one",
+  "title": "John's Gospel Revelation: Volume One",
+  "subtitle": "John chapters 1–5",
+  "author": "Reverend Korede Ipindumi-Adams",
+  "genre": "Religion",
+  "description": "With a foreword by Rev. Victor Adeyemi.",
+  "kind": "flat",
+  "w": 760,
+  "h": 1080,
+  "spine": "#040914",
+  "featured": true
+ },
+ {
+  "slug": "the-honor-code-of-worship",
+  "title": "The Honor Code of Worship",
+  "subtitle": "Unlocking the power of worship through practical reverence",
+  "author": "Reverend Korede Ipindumi-Adams",
+  "genre": "Religion",
+  "description": "With a foreword by Min. Dunsin Oyekan.",
+  "kind": "flat",
+  "w": 760,
+  "h": 1080,
+  "spine": "#4f4b4c",
+  "featured": true
+ },
+ {
   "slug": "anointed-from-his-presence",
   "title": "Anointed from His Presence",
   "subtitle": "Understanding the dynamics of God's presence and the anointing",
